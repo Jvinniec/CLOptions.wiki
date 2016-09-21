@@ -35,7 +35,7 @@ Name  : Dave
 Age   : 33
 Weight: 167.5
 ```
-But this is horribly generic and requires updating the script every time it gets run.
+But this is horribly specific and requires updating the script every time it gets run.
 
 ###Slight improvement###
 Okay, lets make the script slightly more generic. Lets say we expect the user to provide 3 parameters on the command line:
