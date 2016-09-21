@@ -171,8 +171,10 @@ Once all of the parameters are defined, you need to parse the options passed on 
     }
 ```
 The `ParseCommandLine()` method returns true if there is some issue or the user requests the help option. When placed in an `if` statement like this, the script can be exited immediately if one of these happens.
+
 ####Using the arguments####
 The arguments are accessed in one of two ways:
+
 1. Depending on how the parameter was defined, you can access it by the appropriate `As<Type>()` method. For example, the `Name` parameter was declared using `AddStringParam()` so it is accessed using `AsString()`. The `Age` parameter was declared using `AddIntParam()` so it is accessed using `AsInt()`. Current method for accessing variables
     * Declared as: `AddBoolParam`, Accessed using: `AsBool`
     * Declared as: `AddDoubleParam`, Accessed using: `AsDouble`
