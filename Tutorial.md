@@ -1,5 +1,4 @@
-#Tutorial#
-Here are a few options that will be covered in this tutorial:
+Here are a few topics that will be covered in this tutorial:
 
 1. How to include CLOptions in your project.
 2. How to create command line options.
