@@ -1,0 +1,1 @@
+Welcome to the CLOptions wiki! For information on how to use [CLOptions](https://github.com/Jvinniec/CLOptions) feel free to checkout the [[tutorial]] page.
