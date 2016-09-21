@@ -2,3 +2,4 @@
 
 [[Tutorial]]
 * [[Including CLOptions in a Project]]
+* [[Defining Command Line Arguments]]
