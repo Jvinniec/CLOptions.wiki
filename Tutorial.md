@@ -1,6 +1,6 @@
 Here are a few topics that will be covered in this tutorial:
 
-1. How to include CLOptions in your project.
+1. [How to include CLOptions in your project](Using CLOptions)
 2. How to create command line options.
 3. How to print help information.
 4. Additional functionality
