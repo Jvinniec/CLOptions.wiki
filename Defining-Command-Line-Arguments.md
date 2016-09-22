@@ -190,7 +190,7 @@ int main (int argc, char** argv)
     return 0 ;
 }
 ```
-Things have started getting a little more complicated. Note that this method now includes a bit more detail, which you can see in the new `Print_Help()` method. It also allows passing arguments by name so that user can pass the arguments in any order they want. Running this script now looks like:
+Things have started getting a little more complicated. Note that this method now includes a bit more detail, which you can see in the new `PrintHelp()` method. It also allows passing arguments by name so that user can pass the arguments in any order they want. Running this script now looks like:
 ```
 $ ./personaldetails_4 -Name Dave -Age 33 -Weight 167.5
 Name  : Dave
