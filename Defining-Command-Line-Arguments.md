@@ -222,15 +222,9 @@ int main (int argc, char** argv)
 {
     // Define the command line arguments
     CLOptions options ;
-    options.AddStringParam("Name",
-                           "This is the person's name.",
-                           "") ;
-    options.AddIntParam("Age",
-                            "The age of the person in years",
-                            0) ;
-    options.AddDoubleParam("Weight",
-                            "The weight of the person in pounds.",
-                            0.0);
+    options.AddStringParam("Name","This is the person's name.","") ;
+    options.AddIntParam("Age","The age of the person in years",0) ;
+    options.AddDoubleParam("Weight","The weight of the person in pounds.",0.0);
     
     // Parse the command line options
     if (options.ParseCommandLine(argc, argv)) {
