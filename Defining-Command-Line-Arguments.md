@@ -86,6 +86,7 @@ couple of notes:
 
 Now Running this code gives:
 ```
+$ ./personaldetails_2 Dave 33 167.5
 Name  : Dave
 Age   : 33
 Weight: 167.5
