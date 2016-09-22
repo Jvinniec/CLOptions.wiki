@@ -1,5 +1,4 @@
-### Overview ###
-
+## Overview ##
 Here are a few topics that will be covered in this tutorial:
 
 1. [[How to include CLOptions in a project|Including CLOptions in a Project]]
@@ -7,7 +6,7 @@ Here are a few topics that will be covered in this tutorial:
 3. [[How to print help information|Printing Help Information]]
 4. Additional functionality
    * [[Read parameters from a text file|Optional Parameter File]]
-   * [[Provide version information about my script|Adding Version Information]]
+   * [[Provide version information about a script|Adding Version Information]]
 
-###Request Additional Features###
+##Request Additional Features##
 If there are any features that you don't see present here, please submit an issue stating what you would like to see. If I think it's feasible I'll see about adding it into a future release.
