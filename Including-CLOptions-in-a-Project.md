@@ -7,7 +7,7 @@ In order to use [CLOptions](https://github.com/Jvinniec/CLOptions) in your proje
 #include "CLOptions.h"
 ````
 
-3. **Compile your code:** Note that the CLOptions.h header is c++11, so you need to make sure to add the appropriate flags at compile time. You also need to ensure to add `-I/path/to/cloptionsheader/directory` so that the compiler knows about CLOptions. Now, if I wanted to compile the [planetdensity.cpp](https://github.com/Jvinniec/CLOptions/blob/master/examples/planetdensity.cpp) example script I would do the following:
+3. **Compile your code:** Note that the CLOptions.h header is c++11, so you need to make sure to add the appropriate flags at compile time. You also need to ensure to add `-I/path/to/cloptionsheader/directory` so that the compiler knows where to find "CLOptions.h". Now, if I wanted to compile the [planetdensity.cpp](https://github.com/Jvinniec/CLOptions/blob/master/examples/planetdensity.cpp) example script I would do the following:
 ```
 g++ -std=c++11 -I/path/to/CLOptions/include planetdensity.cpp -o planetdensity
 ```
