@@ -1,9 +1,9 @@
 In order to walk you through the process of adding command line arguments, lets use a simple example that demonstrates printing the name, age, and weight of a random person from values provided by the user. We'll look at 4 different versions of a script that accomplishes this:
 
 1. [Basic script](https://github.com/Jvinniec/CLOptions/wiki/Defining-Command-Line-Arguments#basic-script) - The most basic approach that requires the user to update the script and recompile every time they want to change something.
-2. [Slight improvement]() - An updated version that takes the three values from the user, but requires the user to provide them arguments in a specific order and does not provide defaults for any of the values.
-3. [Using GetOpt]() - Further improvement using GetOpt allowing the user to specify the arguments in any order, and provides help text. However, the method requires much more work on the programmers part to ensure all aspects are handled correctly.
-4. [Using CLOptions]() - Code which has the same functionality as the GetOpt version, but with VASTLY less work by the programmer and much more easily expanded on.
+2. [Slight improvement](https://github.com/Jvinniec/CLOptions/wiki/Defining-Command-Line-Arguments#slight-improvement) - An updated version that takes the three values from the user, but requires the user to provide them arguments in a specific order and does not provide defaults for any of the values.
+3. [Using GetOpt](https://github.com/Jvinniec/CLOptions/wiki/Defining-Command-Line-Arguments#using-getopt) - Further improvement using GetOpt allowing the user to specify the arguments in any order, and provides help text. However, the method requires much more work on the programmers part to ensure all aspects are handled correctly.
+4. [Using CLOptions](https://github.com/Jvinniec/CLOptions/wiki/Defining-Command-Line-Arguments#using-cloptions) - Code which has the same functionality as the GetOpt version, but with VASTLY less work by the programmer and much more easily expanded on.
 
 ##Basic script##
 Let's start with a basic script that prints the information of a generic person named dave.
