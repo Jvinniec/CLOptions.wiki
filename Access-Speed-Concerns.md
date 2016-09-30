@@ -1,4 +1,4 @@
-In order to be as flexible as possible with adding new parameters, CLOptions stores its parameters in a `std::map` object. When the user queries for the variable (either using the overloaded `[]` operator or one of the various `.As<type>()` methods) the map has to search for the correct entry. If trying to access the value stored inside a for-loop like this:
+In order to be as flexible as possible with adding new parameters, CLOptions stores its parameters in a `std::map` object. When the user queries for the variable (either using the overloaded `[]` operator or one of the various `.As<type>()` methods) the map has to search for the correct entry. If trying to access the value from inside a for-loop like this:
 ```cpp
 for (int i=0; i<1e6; i++) {
    // Calculate some value from the argument 'MyParameter'
