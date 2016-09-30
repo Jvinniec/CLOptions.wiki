@@ -1,1 +1,1 @@
-Welcome to the CLOptions wiki! For information on how to use [CLOptions](https://github.com/Jvinniec/CLOptions) feel free to checkout the [[tutorial]] page.
+Welcome to the CLOptions wiki! For information on how to use [CLOptions](https://github.com/Jvinniec/CLOptions) feel free to checkout the [[tutorial]] page. For potential concerns regarding using the CLOptions class, see the [[troubleshooting]] page.
