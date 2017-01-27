@@ -5,6 +5,7 @@ Here are a few topics that will be covered in this tutorial:
 2. [[How to use the CLOptions class to create command line arguments|Defining Command Line Arguments]]
 3. [[How to print help information|Printing Help Information]]
 4. Additional functionality
+   * [[Adding short parameter options|Short Parameter Options]]
    * [[Read parameters from a text file|Optional Parameter File]]
    * [[Provide version information about a script|Adding Version Information]]
 
