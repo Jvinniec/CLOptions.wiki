@@ -41,10 +41,10 @@ CLOptions DefineOptions()
 {
     // Define the command line arguments
     CLOptions options ;
-    options.AddStringParam("N,Name","This is the person's name.","") ;
-    options.AddIntParam("A,Age","The age of the person in years",0) ;
-    options.AddDoubleParam("W,Weight","The weight of the person in pounds.",0.0);
-    options.AddVersionInfo("personaldetails v6") ;
+    options.AddStringParam("n,Name","This is the person's name.","") ;
+    options.AddIntParam("a,Age","The age of the person in years",0) ;
+    options.AddDoubleParam("w,Weight","The weight of the person in pounds.",0.0);
+    options.AddVersionInfo("short_options_example v1") ;
     return options ;
 }
 
@@ -68,12 +68,12 @@ AVAILABLE OPTIONS:
                Prints out this help information. 
   -v, -version [no argument]
                Print version information and exit. 
-  -W, -Weight [double, default=0.000000]
+  -w, -Weight [double, default=0.000000]
                The weight of the person in pounds. 
-  -A, -Age [int, default=0]
+  -a, -Age [int, default=0]
                The age of the person in years 
-  -N, -Name [string, default=]
-               This is the person's name. 
+  -n, -Name [string, default=]
+               This is the person's name.  
 ```
 Note that the short variables `v` and `h` are reserved for the version handling and printing the help information, respectively. If changing the short form for these is desired, submit an issue and I'll look into it.
 
