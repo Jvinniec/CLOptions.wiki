@@ -74,7 +74,7 @@ AVAILABLE OPTIONS:
   -n, --Name [string, default=]
                This is the person's name. 
 ```
-It is important to note that if any parameter is given a short form, then the long form parameters MUST be passed with a double dash (as in the help text above). If no parameter is given a short form, then either a single dash or a double dash can be used in front of the parameter name.
+It is important to note that if any parameter is given a short form, then the long form of ANY parameter MUST be passed with a double dash (as in the help text above). If no parameter is given a short form, then either a single dash or a double dash can be used in front of the parameter name.
 
 Note that the short variables `v` and `h` are reserved for the version handling and printing the help information, respectively. If changing the short form for these is desired, submit an issue and I'll look into it.
 
