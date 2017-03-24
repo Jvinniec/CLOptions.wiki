@@ -5,7 +5,7 @@ In order to walk you through the process of adding command line arguments, lets 
 3. [Using GetOpt](https://github.com/Jvinniec/CLOptions/wiki/Defining-Command-Line-Arguments#using-getopt) - Further improvement using GetOpt allowing the user to specify the arguments in any order, and provides help text. However, the method requires much more work on the programmers part to ensure all aspects are handled correctly.
 4. [Using CLOptions](https://github.com/Jvinniec/CLOptions/wiki/Defining-Command-Line-Arguments#using-cloptions) - Code which has the same functionality as the GetOpt version, but with VASTLY less work by the programmer and much more easily expanded on.
 
-##Basic script##
+## Basic script
 Let's start with a basic script that prints the information of a generic person named dave.
 ```cpp
 // personaldetails_1.cpp
@@ -43,7 +43,7 @@ Weight: 167.5
 ```
 But this is horribly specific and requires updating the script every time it gets run. Maybe I want the user to only have to compile once, but be able to pass different values each time the script is run?
 
-##Slight improvement##
+## Slight improvement
 Okay, lets make the script slightly more generic. Lets say we expect the user to provide 3 parameters on the command line:
 
 1. Person's name
@@ -98,7 +98,7 @@ Age   : 33
 Weight: 167.5
 ```
 
-##Using GetOpt##
+## Using GetOpt
 Great! So it works just fine. But what if you wanted to make your command line arguments more flexible? What if you wanted to make the `age` and `weight` parameters optional? One option to achieve this is using "getopt.h". Using this gives the following script.
 ```cpp
 // personaldetails_4.cpp
@@ -204,7 +204,7 @@ Weight: 167.5
 ```
 However, if suddenly you wanted to add another parameter, say `EyeColor`, there are at least three different places that will need to be updated in order to make this happen.
 
-##Using CLOptions##
+## Using CLOptions
 There has to be an easier way to achieve the same functionality. This is where CLOptions begins to shine! Here is how the same script would be implemented using CLOptions:
 ```cpp
 // personaldetails_3.cpp
@@ -245,10 +245,10 @@ int main (int argc, char** argv)
 }
 ```
 Now, before we look at how this code runs, let's break down what has changed.
-####Include Statement####
+#### Include Statement ####
 The first noticeable change is the extra `#include "CLOptions.h"` at the beginning. The reason for this is obvious enough. This allows us to actually include the CLOptions class in our code.
 
-####Defining Command Line Arguments####
+#### Defining Command Line Arguments ####
 The next addition is the code that actually creates the CLOptions object and defines the `Name`, `Age`, and `Weight` parameters.
 ```cpp
     // Define the command line arguments
@@ -264,7 +264,7 @@ Notice that we're actually defining arguments of different types. `Name` is defi
 3. **Default Value:** This is some value that will be used when this parameter is not defined by the user.
 
 This block of code could easily be put into another method to simplify the `main()` function.
-####Parsing Command Line####
+#### Parsing Command Line ####
 Once all of the parameters are defined, you need to parse the options passed on the command line. This is done in the following:
 ```cpp
     // Parse the command line options
@@ -274,7 +274,7 @@ Once all of the parameters are defined, you need to parse the options passed on 
 ```
 The `ParseCommandLine()` method returns true if there is some issue (like an unknown argument was passed) or the user requests the help option. When placed in an `if` statement like this, the script can be exited immediately if one of these happens.
 
-####Using the arguments####
+#### Using the arguments ####
 The arguments are accessed in one of two ways:
 
 1. Depending on how the parameter was defined, you can access it by the appropriate `As<Type>()` method. For example, the `Name` parameter was declared using `AddStringParam()` so it is accessed using `AsString()`. The `Age` parameter was declared using `AddIntParam()` so it is accessed using `AsInt()`. Current method for accessing variables
@@ -284,7 +284,7 @@ The arguments are accessed in one of two ways:
     * Declared as: `AddStringParam`, Accessed using: `AsString`
 2. All arguments can be accessed using the overloaded `operator[]` method which returns the value as a string. So calling `options["Name"]` will return the name as a string, calling `options["Age"]` will return the age as a string, etc...
 
-####Where did the help text go?####
+#### Where did the help text go? ####
 You may have noticed that there is no longer a `Print_Help()` method. That's because CLOptions takes care of that for you! If you ran the code with the `-h` or `-help` option, this is what you would get:
 ```
 $ ./personaldetails_3 -h
@@ -304,7 +304,7 @@ AVAILABLE OPTIONS:
 ```
 So now you already have the help option defined. Not only that, but all of the information we provided, including variable names, what type they are, what their default values are, and a description of the parameter are generated from the information you passed when you created each parameter!
 
-####Running the script####
+#### Running the script ####
 Now when we run the script, we can do it in the following way:
 ```
 $ ./personaldetails_3 -Name Dave -Age 33 -Weight 167.5
